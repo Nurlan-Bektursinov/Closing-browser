@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>49-sabaq</title>
+    <link rel="stylesheet" href="49-sabaq.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="side">
+            <div class="box">1</div>
+            <div class="box">2</div>
+            <div class="box">3</div>
+        </div>
+
+        <button class="center-btn" onclick="closeBrowser()" title="oshiriw">
+            <div class="off-box">
+                <span class="off-text">OFF</span>
+            </div>
+        </button>
+
+        <div class="side">
+            <div class="box">4</div>
+            <div class="box">5</div>
+            <div class="box">6</div>
+        </div>
+    </div>
+
+    <script>
+        function closeBrowser() {
+            try {
+                window.close();
+            } catch(e) {
+                alert("Browzerdi oshiriw mumkin emes.");
+            }
+        }
+    </script>
+
+</body>
+</html>
